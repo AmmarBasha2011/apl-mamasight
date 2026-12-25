@@ -1,0 +1,20 @@
+{
+  "name": "mamasight",
+  "package": "mamasight",
+  "version": "1.0.0",
+  "title": "مكتبة mamasight للغة APL",
+  "description": "مكتبة mamasight للغة APL. كلمات عربية للغة APL تلف حزمة mamasight.",
+  "entry": "mamasight_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mamasight"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mamasight"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mamasight"
+}
